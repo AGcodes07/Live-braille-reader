@@ -1,7 +1,7 @@
 import cv2
 
 # Open your webcam
-camera = cv2.VideoCapture(0)
+camera = cv2.VideoCapture(1)
 
 # Check if camera opened successfully
 if not camera.isOpened():
