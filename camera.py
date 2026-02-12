@@ -20,8 +20,11 @@ while True:
         print("Error: Failed to capture frame from camera")
         break
 
+    # Convert to grayscale
+    gray = cv2.cvtColor(image, cv2.COLOR_BGR2GRAY)
+
     # Show it on screen
-    cv2.imshow("Braille Reader", image)
+    cv2.imshow("Braille Reader", gray)
 
     # Press 'q' to quit
     if cv2.waitKey(1) & 0xFF == ord('q'):
